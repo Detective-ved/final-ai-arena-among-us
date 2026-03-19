@@ -1,0 +1,262 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.21.98.9:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with watchdog (fsevents)
+ * Debugger is active!
+ * Debugger PIN: 871-029-046
+127.0.0.1 - - [20/Mar/2026 01:46:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:46:33] "POST /api/predict-cost HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:46:40] "POST /api/detect-risks HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:46:41] "POST /api/predict-timeline HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:46:44] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+127.0.0.1 - - [20/Mar/2026 01:46:47] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+127.0.0.1 - - [20/Mar/2026 01:46:54] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+127.0.0.1 - - [20/Mar/2026 01:46:56] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [20/Mar/2026 01:47:00] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 201 -
+127.0.0.1 - - [20/Mar/2026 01:47:02] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:47:09] "[35m[1mPOST /api/create-project HTTP/1.1[0m" 201 -
+127.0.0.1 - - [20/Mar/2026 01:47:40] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:47:40] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:47:40] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:47:40] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:47:40] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:47:40] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:47:40] "GET /api/contractors/project-reports/PRJ-57E4D4C7802C HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:48:22] "OPTIONS /api/create-project HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:48:24] "[35m[1mPOST /api/create-project HTTP/1.1[0m" 201 -
+127.0.0.1 - - [20/Mar/2026 01:49:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:49:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:49:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:49:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:49:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:49:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:49:47] "GET /api/contractors/project-reports/PRJ-36EC4EB4668F HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:50:28] "OPTIONS /api/create-project HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:50:30] "[35m[1mPOST /api/create-project HTTP/1.1[0m" 201 -
+127.0.0.1 - - [20/Mar/2026 01:51:32] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:51:32] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:51:32] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:51:32] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:51:32] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:51:32] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 01:51:32] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:03:54] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:07:14] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:07:14] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:07:14] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:07:14] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:07:14] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:07:14] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:07:14] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:10:52] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:10:52] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:10:52] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:10:52] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:10:52] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:10:52] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:10:52] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:12:32] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:12:32] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:12:32] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:12:32] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:12:32] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:12:32] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:12:32] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:13:07] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:13:07] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:13:07] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:13:07] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:13:07] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:13:07] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:13:07] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:25:43] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:25:43] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:25:43] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:25:43] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:25:43] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:25:43] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:25:43] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:26:48] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:26:48] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:26:48] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:26:48] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:26:48] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:26:48] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:26:48] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:34:55] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:34:55] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:34:55] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:34:55] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:34:55] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:34:55] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:34:55] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:38:18] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:38:18] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:38:18] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:38:18] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:38:18] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:38:18] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:38:18] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:50:30] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:50:30] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:50:30] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:50:30] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:50:30] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:50:30] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:50:30] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:51:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:52:20] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:52:20] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:52:20] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:52:20] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:52:20] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:52:20] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:52:20] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:21] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:46] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:46] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:46] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:46] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:46] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:46] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:57:46] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:58:56] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:58:56] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:58:56] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:58:56] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:58:56] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:58:56] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 02:58:56] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:47] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:04:54] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:27] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:27] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:27] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:27] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:27] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:27] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:05:27] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:47] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:47] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:47] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:47] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:55] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:55] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:55] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:55] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:55] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:55] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:07:55] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:21:48] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+ * Detected change in '/Users/princetiwari/Desktop/construction-planner/backend/app/services/contractor_store.py', reloading
+API Call Failed: Expecting value: line 1 column 1 (char 0)
+API Call Failed: Expecting value: line 1 column 1 (char 0)
+API Call Failed: Expecting value: line 1 column 1 (char 0)
+ * Restarting with watchdog (fsevents)
+ * Debugger is active!
+ * Debugger PIN: 871-029-046
+ * Detected change in '/Users/princetiwari/Desktop/construction-planner/backend/app/services/contractor_store.py', reloading
+ * Restarting with watchdog (fsevents)
+ * Debugger is active!
+ * Debugger PIN: 871-029-046
+ * Detected change in '/Users/princetiwari/Desktop/construction-planner/backend/app/services/tracking_store.py', reloading
+ * Restarting with watchdog (fsevents)
+ * Debugger is active!
+ * Debugger PIN: 871-029-046
+ * Detected change in '/Users/princetiwari/Desktop/construction-planner/backend/app/services/tracking_store.py', reloading
+ * Restarting with watchdog (fsevents)
+ * Debugger is active!
+ * Debugger PIN: 871-029-046
+127.0.0.1 - - [20/Mar/2026 03:56:27] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:56:27] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:56:27] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:56:27] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:56:27] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:56:27] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:56:27] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:58:04] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:58:04] "OPTIONS /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:58:04] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:58:04] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:58:04] "GET /api/auth/notifications HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:58:04] "GET /api/contractors/user-projects/26 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Mar/2026 03:58:04] "GET /api/contractors/project-reports/PRJ-DFA64F4AB949 HTTP/1.1" 200 -
